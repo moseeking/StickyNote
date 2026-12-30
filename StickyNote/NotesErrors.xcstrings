@@ -1,0 +1,281 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "备忘录会改写分项内的段落格式，请先改为普通分项。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes changes paragraph formatting inside list items. Convert them to a simple list first."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "备忘录会改写特殊空白字符，请先替换或移除这些字符。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes changes special whitespace characters. Replace or remove them first."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "备忘录列表读取不完整，请重新同步": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The list of notes is incomplete. Sync again."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "备忘录查询结果发生变化，请重试": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The results from Apple Notes changed. Try again."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "备忘录标识已变化，请重试": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The note ID changed. Try again."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法安全写入清单或复杂内容，请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This checklist or complex content can’t be saved safely here. Edit it in Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法无损写入分项，请先核对格式。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The list can’t be saved without losing formatting. Check it before trying again."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对列表编号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify the list numbering."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对备忘录中的字符": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify the characters in Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对备忘录中的格式边界": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify where the formatting starts and ends."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对备忘录中的链接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify links in Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对备忘录修改时间": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify when the note was last modified."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对备忘录原文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify the original note in Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对备忘录锁定状态": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify whether the note is locked."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法核对引用边界": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify the start and end of the quote."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认备忘录查询结果": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify the results from Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认备忘录正文，富文本和纯文本不一致": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The rich and plain text returned by Apple Notes don’t match."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认备忘录正文，富文本和纯文本的空行不一致": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blank lines differ between the rich and plain text in Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认备忘录正文，读取期间内容有变化": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The note changed while it was being read. Reload it."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认备忘录正文，返回的数据不完整": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes returned incomplete data. Reload the note."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认备忘录正文，锁定状态已变化": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The note’s lock status changed. Reload it."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认新建备忘录的标识": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify the new note’s ID."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "无法确认追加后的正文，未写入备忘录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t verify the appended text. No changes were written to Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "未能确认删除结果，请在备忘录中核对。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t confirm deletion. Check Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "未能确认归档位置，请在备忘录中核对。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t confirm where the note was archived. Check Apple Notes."
+          }
+        }
+      },
+      "extractionState": "manual"
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+._*
+
+# Local development instructions and configuration
+/AGENTS.md
+/.codex/
+.local/
+*.local.xcconfig
+.env
+.env.*
+!.env.example
+
+# Signing and release credentials
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keychain-db
+
+# Xcode
+DerivedData/
+.derivedData/
+.app-dist/
+build/
+*.xcuserstate
+*.profraw
+*.profdata
+*.xcresult/
+*.xcarchive/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Local logs and note history
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Generated app and GitHub Releases assets
+*.app/
+*.dmg
+/StickyNote*.zip
+/appcast.xml
+*.delta

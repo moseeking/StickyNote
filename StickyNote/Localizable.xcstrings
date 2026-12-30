@@ -1,0 +1,4964 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "%@\n请先返回便签，复制需要保留的内容。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\nGo back and copy the text you want to keep before quitting."
+          }
+        }
+      }
+    },
+    "%@ · 已撕出，点击回到独立窗口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Click to return to the floating window"
+          }
+        }
+      }
+    },
+    "%@ · 沿卡组拖动排序，向外拖出便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Drag along the tabs to reorder or away from the edge to detach"
+          }
+        }
+      }
+    },
+    "%@ 已被占用，请换一个组合。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is already in use. Try a different key combination."
+          }
+        }
+      }
+    },
+    "%@，%@ 磅": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@ points"
+          }
+        }
+      }
+    },
+    "%lld 张": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld note"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld notes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 张便签": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld note"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld notes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 版": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld version"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld versions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld pt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pt"
+          }
+        }
+      }
+    },
+    "**当前令牌将失效**。再次开启后，请重新复制配置。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**The current token will stop working**. Copy the new configuration when you turn MCP back on."
+          }
+        }
+      }
+    },
+    "**无法确认保存结果**。请先核对 Apple 备忘录中的内容。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Couldn’t verify the save**. Check the note in Apple Notes first."
+          }
+        }
+      }
+    },
+    "**旧配置将立即失效**。请用新配置重新连接客户端。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**The old configuration will stop working immediately**. Reconnect your clients with the new configuration."
+          }
+        }
+      }
+    },
+    "**未能复制草稿**。请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Couldn’t copy the draft**. Try again."
+          }
+        }
+      }
+    },
+    "**清空后无法恢复历史版本**。未确认草稿和 Apple 备忘录中的原件会保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Cleared versions can’t be recovered**. Unsynced drafts and originals in Apple Notes will be kept."
+          }
+        }
+      }
+    },
+    "**移除后无法恢复此版本**。Apple 备忘录中的原件不会改变。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**This version can’t be recovered after removal**. The original in Apple Notes won’t change."
+          }
+        }
+      }
+    },
+    "Agent 改写前": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before Agent Edit"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Apple 备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes"
+          }
+        }
+      }
+    },
+    "Apple 备忘录**未保留原有引用**。请核对引用的段落。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes **lost the original block quotes**. Check the affected paragraphs."
+          }
+        }
+      }
+    },
+    "Apple 备忘录**未保留部分下划线**。请核对两个版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes **didn’t keep all underlining**. Compare both versions."
+          }
+        }
+      }
+    },
+    "Apple 备忘录**未保留部分斜体**。请核对两个版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes **didn’t keep all italics**. Compare both versions."
+          }
+        }
+      }
+    },
+    "Apple 备忘录**未保留部分等宽字体**。请核对两个版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes **lost some monospaced formatting**. Compare both versions."
+          }
+        }
+      }
+    },
+    "Apple 备忘录**未保留部分粗体**。请核对两个版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes **didn’t keep all bold text**. Compare both versions."
+          }
+        }
+      }
+    },
+    "Apple 备忘录**未保留部分粗体和斜体**。请核对两个版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes **lost some bold and italic formatting**. Compare both versions."
+          }
+        }
+      }
+    },
+    "Apple 备忘录中的**正文与提交内容不一致**。请核对两个版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**The note differs from the submitted version**. Compare both versions."
+          }
+        }
+      }
+    },
+    "Apple 备忘录中的原件不会改变，退出时不再提醒。**清空历史也会删除这份草稿**。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The original in Apple Notes won’t change. You won’t be reminded on quit. **Clearing history will delete this draft too**."
+          }
+        }
+      }
+    },
+    "Apple 备忘录会改写**%@**。请先定位并替换该字符。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes changes the **%@** character. Locate and replace it first."
+          }
+        }
+      }
+    },
+    "Apple 备忘录返回的**纯文本与提交内容不一致**。请核对两个版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**The plain text differs from the submitted text**. Compare both versions."
+          }
+        }
+      }
+    },
+    "JXA 常驻工作进程已关闭。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The JXA helper has stopped."
+          }
+        }
+      }
+    },
+    "JXA 常驻工作进程意外关闭（退出状态 %d）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The JXA helper quit unexpectedly (exit code %d)."
+          }
+        }
+      }
+    },
+    "MCP 未能确认操作结果，请先检查便签内容，避免重复写入。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP couldn’t confirm the result. Check the note before trying again to avoid duplicate edits."
+          }
+        }
+      }
+    },
+    "MCP 请求超过 2 MiB。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The MCP request exceeds 2 MiB."
+          }
+        }
+      }
+    },
+    "MCP 连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP Connection"
+          }
+        }
+      }
+    },
+    "StickyNote": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StickyNote"
+          }
+        }
+      }
+    },
+    "StickyNote 偏好设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StickyNote Settings"
+          }
+        }
+      }
+    },
+    "上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top"
+          }
+        }
+      }
+    },
+    "上一个匹配": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous Match"
+          }
+        }
+      }
+    },
+    "上下位置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vertical position"
+          }
+        }
+      }
+    },
+    "上次同步": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last Sync"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "上次检查：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last checked: %@"
+          }
+        }
+      }
+    },
+    "下": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bottom"
+          }
+        }
+      }
+    },
+    "下一个匹配": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next Match"
+          }
+        }
+      }
+    },
+    "下划线": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Underline"
+          }
+        }
+      }
+    },
+    "不支持引用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quote · Read only"
+          }
+        }
+      }
+    },
+    "不支持文字颜色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text color · Read only"
+          }
+        }
+      }
+    },
+    "不支持此格式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsupported format"
+          }
+        }
+      }
+    },
+    "不支持清单": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checklist · Read only"
+          }
+        }
+      }
+    },
+    "不支持高亮": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Highlight · Read only"
+          }
+        }
+      }
+    },
+    "与「备忘录」通信超时，请确认备忘录应用未卡死。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes timed out. Check whether the app is responding."
+          }
+        }
+      }
+    },
+    "丢弃草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discard Draft"
+          }
+        }
+      }
+    },
+    "两个版本的**上标或下标不同**。请核对数字和符号的位置。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Superscripts or subscripts differ**. Check the positions of numbers and symbols."
+          }
+        }
+      }
+    },
+    "两个版本的**分隔线数量或位置不同**。请核对段落分隔。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**The number or position of dividers differs**. Check the paragraph breaks."
+          }
+        }
+      }
+    },
+    "两个版本的**列表编号或符号不同**。请核对列表顺序和层级。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**List numbers or markers differ**. Check the order and nesting of items."
+          }
+        }
+      }
+    },
+    "两个版本的**删除线范围不同**。请检查哪些文字被划掉了。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Strikethrough differs** between versions. Check which words are crossed out."
+          }
+        }
+      }
+    },
+    "两个版本的**粗体和下划线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **bold and underline**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**斜体和下划线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **italic and underline**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**粗体、斜体和下划线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **bold, italic, and underline**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**粗体和删除线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **bold and strikethrough**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**斜体和删除线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **italic and strikethrough**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**粗体、斜体和删除线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **bold, italic, and strikethrough**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**下划线和删除线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **underline and strikethrough**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**粗体、下划线和删除线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **bold, underline, and strikethrough**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**斜体、下划线和删除线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **italic, underline, and strikethrough**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**粗体、斜体、下划线和删除线范围不同**。请核对相关文字。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The versions differ in **bold, italic, underline, and strikethrough**. Check the affected text."
+          }
+        }
+      }
+    },
+    "两个版本的**引用范围不同**。请核对引用的段落。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Block quotes cover different text**. Check the quoted paragraphs."
+          }
+        }
+      }
+    },
+    "两个版本的**文字格式不同**。请在 Apple 备忘录中核对格式。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Text formatting differs**. Check the formatting in Apple Notes."
+          }
+        }
+      }
+    },
+    "两个版本的**标题层级或位置不同**。请核对相关段落。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Heading levels or positions differ**. Check the affected paragraphs."
+          }
+        }
+      }
+    },
+    "两个版本的**链接地址或范围不同**。请在 Apple 备忘录中核对链接。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Link destinations or ranges differ**. Check the links in Apple Notes."
+          }
+        }
+      }
+    },
+    "为避免**覆盖备忘录中的更改**，新输入的内容只保存在本地草稿中。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To avoid **overwriting changes in Apple Notes**, new edits stay in your local draft."
+          }
+        }
+      }
+    },
+    "主开发": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lead Developer"
+          }
+        }
+      }
+    },
+    "仅保留历史": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Only in History"
+          }
+        }
+      }
+    },
+    "仅保留历史…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Only in History…"
+          }
+        }
+      }
+    },
+    "仅在本机历史中保留这份草稿？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep this draft only in local history?"
+          }
+        }
+      }
+    },
+    "仅限当前工作区，需保持 StickyNote 运行。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents can access only the current workspace while StickyNote is running."
+          }
+        }
+      }
+    },
+    "仍然退出": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit Anyway"
+          }
+        }
+      }
+    },
+    "便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "便签仍在编辑或工作区已变化，已取消归档。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archiving canceled because the note is being edited or the workspace changed."
+          }
+        }
+      }
+    },
+    "便签仍在输入或保存，完成后请重新切换工作区。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish editing and wait for the note to save before switching workspaces."
+          }
+        }
+      }
+    },
+    "便签有新的修改，已取消删除。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deletion canceled because the note has new edits."
+          }
+        }
+      }
+    },
+    "保存可能**丢失上标或下标**，改变数字或公式的含义。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving could **remove superscripts or subscripts** and change the meaning of a formula."
+          }
+        }
+      }
+    },
+    "保存可能**丢失列表层级**。请在 Apple 备忘录中编辑多级列表。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving could **flatten nested lists**. Edit them in Apple Notes."
+          }
+        }
+      }
+    },
+    "保存可能**丢失嵌入的对象或格式**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving could **remove embedded objects or formatting**. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "保存可能**丢失部分链接地址**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving could **remove some link destinations**. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "保存可能**改变列表编号或顺序**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving could **change list numbering or order**. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "保存可能**移除分隔线**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving could **remove dividers**. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "保存核对清单可能**丢失勾选状态**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving this checklist could **erase checkmarks**. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "保存表格可能**丢失单元格内容或格式**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving could **remove table content or formatting**. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "保持展开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Expanded"
+          }
+        }
+      }
+    },
+    "保留原件和历史版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The original and its history will be kept."
+          }
+        }
+      }
+    },
+    "修改「%@」快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change the shortcut for “%@”"
+          }
+        }
+      }
+    },
+    "修改只保存在**本地草稿**中。另存为新便签后才能继续同步。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes are in your **local draft only**. Save as a new note to resume syncing."
+          }
+        }
+      }
+    },
+    "偏好设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "偏好设置…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings…"
+          }
+        }
+      }
+    },
+    "停靠与显示": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Position & Display"
+          }
+        }
+      }
+    },
+    "允许修改便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow changes to notes"
+          }
+        }
+      }
+    },
+    "允许本机 Agent 连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow local agents to connect"
+          }
+        }
+      }
+    },
+    "先清空搜索，再清空历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear the search before clearing history"
+          }
+        }
+      }
+    },
+    "全屏时也显示便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show notes over full-screen apps"
+          }
+        }
+      }
+    },
+    "全选": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select All"
+          }
+        }
+      }
+    },
+    "关于": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        }
+      }
+    },
+    "关闭 MCP 连接？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off MCP?"
+          }
+        }
+      }
+    },
+    "关闭便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Note"
+          }
+        }
+      }
+    },
+    "关闭历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Version History"
+          }
+        }
+      }
+    },
+    "关闭或收起便签（⌘W）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close or collapse note (⌘W)"
+          }
+        }
+      }
+    },
+    "关闭查找": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Find"
+          }
+        }
+      }
+    },
+    "关闭查找条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close the Find bar"
+          }
+        }
+      }
+    },
+    "关闭窗口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Window"
+          }
+        }
+      }
+    },
+    "关闭连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Off"
+          }
+        }
+      }
+    },
+    "写入前原文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before Saving"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "冲突取舍前": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before Resolution"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "减小字号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decrease Font Size"
+          }
+        }
+      }
+    },
+    "切回并打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch Back and Open"
+          }
+        }
+      }
+    },
+    "切换为%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change to %@"
+          }
+        }
+      }
+    },
+    "切换便签纸颜色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change Note Color"
+          }
+        }
+      }
+    },
+    "切换分项，停留可选横杠或数字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toggle list. Hover to choose Dashes or Numbers."
+          }
+        }
+      }
+    },
+    "切换工作区": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch Workspace"
+          }
+        }
+      }
+    },
+    "切换颜色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change Color"
+          }
+        }
+      }
+    },
+    "列表使用正文字号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lists use the body text size"
+          }
+        }
+      }
+    },
+    "删除": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "删除便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Note"
+          }
+        }
+      }
+    },
+    "删除到 Apple 备忘录「最近删除」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move to Recently Deleted in Apple Notes"
+          }
+        }
+      }
+    },
+    "删除前": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before Deletion"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "删除后移入「最近删除」，归档后移入指定文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted notes go to Recently Deleted. Archived notes go to the folder you choose."
+          }
+        }
+      }
+    },
+    "删除线": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strikethrough"
+          }
+        }
+      }
+    },
+    "删除这张便签？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this note?"
+          }
+        }
+      }
+    },
+    "刷新": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        }
+      }
+    },
+    "刷新工作区": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh Workspace"
+          }
+        }
+      }
+    },
+    "剪切": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cut"
+          }
+        }
+      }
+    },
+    "副标题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heading"
+          }
+        }
+      }
+    },
+    "加粗": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bold"
+          }
+        }
+      }
+    },
+    "匹配 %lld 版": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld match"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld matches"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "历史含上次同步的本机编辑稿，仅存于本机，未单独加密。不保存附件或已锁定的正文。原件加锁或删除后，旧版本仍可查看。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History includes your last synced edits. It stays on this Mac without separate encryption. Attachments and locked content are excluded. Earlier versions remain available if you lock or delete the original."
+          }
+        }
+      }
+    },
+    "历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version History"
+          }
+        }
+      }
+    },
+    "原工作区不可用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original workspace unavailable"
+          }
+        }
+      }
+    },
+    "原工作区不可用。请完成当前输入，保留草稿后再重新连接或切换工作区。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The previous workspace is unavailable. Finish typing and save your draft before reconnecting or switching workspaces."
+          }
+        }
+      }
+    },
+    "原工作区不可用，已暂停 MCP 访问。请重新连接或在偏好设置中选择工作区。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP access is paused because the previous workspace is unavailable. Reconnect or choose a workspace in Settings."
+          }
+        }
+      }
+    },
+    "去河边拍日落": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunset by the river"
+          }
+        }
+      }
+    },
+    "发现新版本 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ is available"
+          }
+        }
+      }
+    },
+    "取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "取消%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove %@"
+          }
+        }
+      }
+    },
+    "取消手动只读": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Read-Only Setting"
+          }
+        }
+      }
+    },
+    "取消置顶便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpin Note"
+          }
+        }
+      }
+    },
+    "取消置顶，恢复普通窗口层级": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpin to stop keeping this note on top"
+          }
+        }
+      }
+    },
+    "叠放便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stack Notes"
+          }
+        }
+      }
+    },
+    "另存为新便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as New Note"
+          }
+        }
+      }
+    },
+    "另存为新便签失败，请先复制本地草稿。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t save as a new note. Copy your local draft first."
+          }
+        }
+      }
+    },
+    "另存到": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save to"
+          }
+        }
+      }
+    },
+    "只显示前 %lld 张便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show only the first %lld"
+          }
+        }
+      }
+    },
+    "只读": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read Only"
+          }
+        }
+      }
+    },
+    "只读模式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read-Only Mode"
+          }
+        }
+      }
+    },
+    "右": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "同步中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syncing…"
+          }
+        }
+      }
+    },
+    "同步中断，请检查 Apple 备忘录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync interrupted. Check Apple Notes."
+          }
+        }
+      }
+    },
+    "同步备忘录失败：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t sync with Apple Notes. %@"
+          }
+        }
+      }
+    },
+    "同步已暂停": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync Paused"
+          }
+        }
+      }
+    },
+    "同步已暂停，核对版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync paused. Review versions"
+          }
+        }
+      }
+    },
+    "同步已暂停，点按核对本地草稿与 Apple 备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync is paused. Click to compare your local draft with Apple Notes."
+          }
+        }
+      }
+    },
+    "同步文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync folder"
+          }
+        }
+      }
+    },
+    "同步状态": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync Status"
+          }
+        }
+      }
+    },
+    "含 %lld 个附件。在这里保存可能**丢失附件**。": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Saving here could **remove %lld attachment**."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Saving here could **remove %lld attachments**."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "启用全局快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable global shortcuts"
+          }
+        }
+      }
+    },
+    "周六 10:30，在公园门口见。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meet at the park gate at 10:30 on Saturday."
+          }
+        }
+      }
+    },
+    "回到独立窗口": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return to Floating Window"
+          }
+        }
+      }
+    },
+    "在 Apple 备忘录中打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Apple Notes"
+          }
+        }
+      }
+    },
+    "在「隐私与安全性 → 自动化」中允许 StickyNote 访问「备忘录」，然后点「重新连接」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Privacy & Security → Automation, allow StickyNote to access Apple Notes, then click Reconnect."
+          }
+        }
+      }
+    },
+    "在备忘录中打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Apple Notes"
+          }
+        }
+      }
+    },
+    "在所有桌面置顶，保持在普通窗口上方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep this note above other windows on all desktops"
+          }
+        }
+      }
+    },
+    "在这里保存可能**丢失块引用格式**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Block quotes are read-only. Saving could **remove formatting**."
+          }
+        }
+      }
+    },
+    "增大字号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Increase Font Size"
+          }
+        }
+      }
+    },
+    "备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes"
+          }
+        }
+      }
+    },
+    "备忘录中的内容已更改，已取消删除。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deletion canceled because the note changed in Apple Notes."
+          }
+        }
+      }
+    },
+    "备忘录仍在变化，请稍后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The note is still changing. Try again in a moment."
+          }
+        }
+      }
+    },
+    "备忘录尚未就绪，请打开「备忘录」完成首次设置后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Apple Notes and finish setting it up, then try again."
+          }
+        }
+      }
+    },
+    "备忘录工作进程返回了多余的数据，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Apple Notes helper returned extra data. Try again."
+          }
+        }
+      }
+    },
+    "备忘录工作进程返回空数据。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Apple Notes helper returned no data."
+          }
+        }
+      }
+    },
+    "备忘录已有其他更改": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note Changed in Apple Notes"
+          }
+        }
+      }
+    },
+    "备忘录已退出，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes has quit. Try again."
+          }
+        }
+      }
+    },
+    "备忘录未确认操作结果，请核对。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes didn’t confirm the action. Check the result in Apple Notes."
+          }
+        }
+      }
+    },
+    "备忘录访问权限已变化，新便签未自动删除。请检查备忘录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Access to Apple Notes changed. The new note wasn’t deleted automatically. Check Apple Notes."
+          }
+        }
+      }
+    },
+    "备忘录访问权限已变化，请重新核对版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Access to Apple Notes changed. Review both versions again."
+          }
+        }
+      }
+    },
+    "备忘录返回的操作标识不匹配，请核对同步结果。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes returned a different request ID. Check your changes."
+          }
+        }
+      }
+    },
+    "复制 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy %@"
+          }
+        }
+      }
+    },
+    "复制全文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy All Text"
+          }
+        }
+      }
+    },
+    "复制失败。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t copy."
+          }
+        }
+      }
+    },
+    "复制失败，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t copy. Try again."
+          }
+        }
+      }
+    },
+    "复制本地草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Local Draft"
+          }
+        }
+      }
+    },
+    "复制正文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Text"
+          }
+        }
+      }
+    },
+    "外观与字号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "外部更新前": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before External Edit"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "如果这是核对清单，保存可能**丢失勾选状态**。请先确认它是普通分项列表。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving a checklist could **erase checkmarks**. Confirm this is a regular bulleted list first."
+          }
+        }
+      }
+    },
+    "完成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "定位字符": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find Character"
+          }
+        }
+      }
+    },
+    "客户端配置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client Configuration"
+          }
+        }
+      }
+    },
+    "将在后台打开「备忘录」，读取所选工作区的便签。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StickyNote opens Apple Notes in the background to read notes in your selected workspace."
+          }
+        }
+      }
+    },
+    "将用备忘录中的版本**替换本地草稿**。草稿会保留在本机历史中。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The version in Apple Notes will **replace your local draft**. The draft will stay in local history."
+          }
+        }
+      }
+    },
+    "将用本地草稿**替换 Apple 备忘录中的原件**。旧版会保留在本机历史中。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your draft will **replace the original in Apple Notes**. The previous version will stay in local history."
+          }
+        }
+      }
+    },
+    "尚未配置更新来源": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update source not configured"
+          }
+        }
+      }
+    },
+    "居中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Center"
+          }
+        }
+      }
+    },
+    "屏幕右侧": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "屏幕左侧": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "屏幕底部": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bottom"
+          }
+        }
+      }
+    },
+    "展开便签卡组": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expand Note Tabs"
+          }
+        }
+      }
+    },
+    "展开其余 %lld 张便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show %lld more"
+          }
+        }
+      }
+    },
+    "展开或收起贴边便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toggle Note Tabs"
+          }
+        }
+      }
+    },
+    "展开查看其余 %lld 张便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show %lld more"
+          }
+        }
+      }
+    },
+    "展开版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expand Versions"
+          }
+        }
+      }
+    },
+    "工作区": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Workspace"
+          }
+        }
+      }
+    },
+    "左": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "左右位置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horizontal position"
+          }
+        }
+      }
+    },
+    "已保留本地草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local Draft Kept"
+          }
+        }
+      }
+    },
+    "已加锁": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locked"
+          }
+        }
+      }
+    },
+    "已加锁备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locked Note"
+          }
+        }
+      }
+    },
+    "已另存一份。原草稿还有新的修改，已为你保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A copy was saved. Newer changes remain in the original draft."
+          }
+        }
+      }
+    },
+    "已另存为新便签，原件未修改。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved as a new note. The original is unchanged."
+          }
+        }
+      }
+    },
+    "已复制": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        }
+      }
+    },
+    "已复制 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied %@"
+          }
+        }
+      }
+    },
+    "已复制正文。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text copied."
+          }
+        }
+      }
+    },
+    "已存入本机历史的草稿会保留，其他修改可能丢失。请先核对版本或复制内容。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drafts in local history will be kept. Other changes may be lost. Compare versions or copy your changes before quitting."
+          }
+        }
+      }
+    },
+    "已授权": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allowed"
+          }
+        }
+      }
+    },
+    "已撕出，点击回到独立窗口，%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, floating. Click to return to its window."
+          }
+        }
+      }
+    },
+    "已置顶，%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinned, %@"
+          }
+        }
+      }
+    },
+    "已连接备忘录，可以开始记录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected to Apple Notes. You’re ready to take notes."
+          }
+        }
+      }
+    },
+    "已重新读取，请再次核对": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reloaded · Review Again"
+          }
+        }
+      }
+    },
+    "带上相机和胶卷": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pack camera and film"
+          }
+        }
+      }
+    },
+    "应用内": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In StickyNote"
+          }
+        }
+      }
+    },
+    "开发者": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer"
+          }
+        }
+      }
+    },
+    "开始使用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Started"
+          }
+        }
+      }
+    },
+    "开始记录便签…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write a note…"
+          }
+        }
+      }
+    },
+    "引用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quote"
+          }
+        }
+      }
+    },
+    "引用样式仅保存在本机，编辑后可能**丢失引用格式**。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quote formatting is stored only on this Mac. Editing could **remove it**."
+          }
+        }
+      }
+    },
+    "归档": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive"
+          }
+        }
+      }
+    },
+    "归档便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive Note"
+          }
+        }
+      }
+    },
+    "归档到指定文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move to the archive folder"
+          }
+        }
+      }
+    },
+    "归档文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archive folder"
+          }
+        }
+      }
+    },
+    "当前无法检测权限：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can’t check permissions right now. %@"
+          }
+        }
+      }
+    },
+    "快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortcuts"
+          }
+        }
+      }
+    },
+    "快速新建便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick New Note"
+          }
+        }
+      }
+    },
+    "忽略错误": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dismiss Error"
+          }
+        }
+      }
+    },
+    "恢复「%@」默认快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore the default shortcut for “%@”"
+          }
+        }
+      }
+    },
+    "恢复编辑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enable Editing"
+          }
+        }
+      }
+    },
+    "恢复记录仍在保存，已保留原文。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A recovery copy is still being saved. The original has been kept."
+          }
+        }
+      }
+    },
+    "恢复记录仍在保存，请稍后再切换工作区。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A recovery copy is still being saved. Try switching workspaces in a moment."
+          }
+        }
+      }
+    },
+    "恢复记录仍在保存，请稍后重新连接。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A recovery copy is still being saved. Try reconnecting in a moment."
+          }
+        }
+      }
+    },
+    "恢复默认快捷键 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore the default shortcut %@"
+          }
+        }
+      }
+    },
+    "打开登录项设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Login Items Settings"
+          }
+        }
+      }
+    },
+    "打开系统设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        }
+      }
+    },
+    "找不到原件，已保留草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original Missing · Draft Kept"
+          }
+        }
+      }
+    },
+    "找不到指定的备忘录文件夹，可能已被重命名或删除。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Apple Notes folder may have been renamed or deleted."
+          }
+        }
+      }
+    },
+    "找不到该笔记，可能已在其他设备上删除。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note may have been deleted on another device."
+          }
+        }
+      }
+    },
+    "拔下图钉（取消置顶）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpin Note"
+          }
+        }
+      }
+    },
+    "拔下图钉，恢复自动收起": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpin to let this note collapse automatically"
+          }
+        }
+      }
+    },
+    "拖入文本框粘贴内容，拖入废纸篓删除，拖到空白处独立浮窗": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text field → Paste\nTrash → Delete\nElsewhere → Float"
+          }
+        }
+      }
+    },
+    "拖动便签，拖到边缘卡组上松开即可收回": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to move. Drop on the note tabs to put it back."
+          }
+        }
+      }
+    },
+    "拖动彩色纸边移动便签，拖到边缘卡组上松开即可收回": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag the colored edge to move the note. Drop it on the note tabs to put it back."
+          }
+        }
+      }
+    },
+    "拖至左侧、右侧或底部停靠，双击居中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to dock on the left, right, or bottom. Double-click to center."
+          }
+        }
+      }
+    },
+    "拷贝": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "按下组合键…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press keys…"
+          }
+        }
+      }
+    },
+    "按住拖动可直接撕出为悬浮便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to detach as a floating note"
+          }
+        }
+      }
+    },
+    "按分项编辑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit as List"
+          }
+        }
+      }
+    },
+    "换页符": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "form feed"
+          }
+        }
+      }
+    },
+    "授权并连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow and Connect"
+          }
+        }
+      }
+    },
+    "授权并连接备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow and Connect"
+          }
+        }
+      }
+    },
+    "搜索标题或正文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search titles or text"
+          }
+        }
+      }
+    },
+    "搜索此便签的历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search this note’s history"
+          }
+        }
+      }
+    },
+    "撕一张新便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tear Off a New Note"
+          }
+        }
+      }
+    },
+    "撕下为独立浮窗": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Floating Window"
+          }
+        }
+      }
+    },
+    "撤销": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "操作已取消，请稍后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action canceled. Try again later."
+          }
+        }
+      }
+    },
+    "收起便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collapse Notes"
+          }
+        }
+      }
+    },
+    "收起版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collapse Versions"
+          }
+        }
+      }
+    },
+    "数字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numbers"
+          }
+        }
+      }
+    },
+    "文件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File"
+          }
+        }
+      }
+    },
+    "斜体": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Italic"
+          }
+        }
+      }
+    },
+    "新便签已在使用，请核对两份内容。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The new note is already in use. Compare both versions."
+          }
+        }
+      }
+    },
+    "新便签的状态已变更，未自动删除。请检查备忘录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The new note changed and wasn’t deleted automatically. Check Apple Notes."
+          }
+        }
+      }
+    },
+    "新建便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Note"
+          }
+        }
+      }
+    },
+    "无标题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untitled"
+          }
+        }
+      }
+    },
+    "无标题便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untitled Note"
+          }
+        }
+      }
+    },
+    "无正文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No text"
+          }
+        }
+      }
+    },
+    "无法保存新令牌，请检查应用支持目录的写入权限。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t save the new token. Check write access to the Application Support folder."
+          }
+        }
+      }
+    },
+    "无法加载便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Load Note"
+          }
+        }
+      }
+    },
+    "无法启动本机 MCP 服务。请检查是否已打开另一个 StickyNote，再重新启用。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t start MCP. Check for another copy of StickyNote, then turn MCP on again."
+          }
+        }
+      }
+    },
+    "无法启用本机 MCP 通道，请检查是否已运行另一份 StickyNote。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t start the local MCP connection. Check whether another copy of StickyNote is running."
+          }
+        }
+      }
+    },
+    "无法启用此快捷键，请换一个组合。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can’t enable this shortcut. Try a different key combination."
+          }
+        }
+      }
+    },
+    "无法安全保存历史版本，已暂停本次操作。请检查本机存储空间和文件权限。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This action is paused because version history couldn’t be saved. Check available storage and file permissions."
+          }
+        }
+      }
+    },
+    "无法将访问令牌排除在备份之外，已停用 MCP。请检查文件权限。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t exclude the access token from backups. MCP is off. Check the file permissions."
+          }
+        }
+      }
+    },
+    "无法构造 Apple Notes 目标描述符": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t prepare a request to Apple Notes."
+          }
+        }
+      }
+    },
+    "无法核对原文，已暂停写入。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving paused because the original note couldn’t be verified."
+          }
+        }
+      }
+    },
+    "无法清理本机历史。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t clear local history."
+          }
+        }
+      }
+    },
+    "无法清空快捷键，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t clear the shortcut. Try again."
+          }
+        }
+      }
+    },
+    "无法确认写入结果。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t confirm that the changes were saved."
+          }
+        }
+      }
+    },
+    "无法确认新建结果，请检查 Apple 备忘录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t confirm that the note was created. Check Apple Notes."
+          }
+        }
+      }
+    },
+    "无法确认是否已另存，请检查 Apple 备忘录。历史版本已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t confirm the save. Check Apple Notes. This version is still in history."
+          }
+        }
+      }
+    },
+    "无法获取登录项状态。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t check whether StickyNote opens at login."
+          }
+        }
+      }
+    },
+    "无法解析备忘录返回的数据，请重新读取。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t read the response from Apple Notes. Reload the note."
+          }
+        }
+      }
+    },
+    "无法读取标准输入。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t read standard input."
+          }
+        }
+      }
+    },
+    "无法读取访问令牌，已停用 MCP。重新开启可生成新令牌。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t read the access token. MCP is off. Turn it back on to generate a new token."
+          }
+        }
+      }
+    },
+    "无法连接到「备忘录」应用：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t connect to Apple Notes. %@"
+          }
+        }
+      }
+    },
+    "无法验证这份草稿，已保留原始记录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This draft couldn’t be verified. The original record is still available."
+          }
+        }
+      }
+    },
+    "显示方式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display Style"
+          }
+        }
+      }
+    },
+    "显示更多便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show More Notes"
+          }
+        }
+      }
+    },
+    "显示更多版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show More Versions"
+          }
+        }
+      }
+    },
+    "显示的是旧版本。新输入将保留为本地草稿。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Showing an older version. New edits will stay in a local draft."
+          }
+        }
+      }
+    },
+    "晴空蓝": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sky Blue"
+          }
+        }
+      }
+    },
+    "暂无历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Versions Yet"
+          }
+        }
+      }
+    },
+    "暂无可用备忘录文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Apple Notes folders available"
+          }
+        }
+      }
+    },
+    "暂无文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Folders"
+          }
+        }
+      }
+    },
+    "暂时无法读取本机历史。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can’t load local version history right now."
+          }
+        }
+      }
+    },
+    "暂时无法读取该版本，请关闭后刷新。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t open this version. Close the preview and refresh."
+          }
+        }
+      }
+    },
+    "暖白": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ivory"
+          }
+        }
+      }
+    },
+    "暖黄": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm Yellow"
+          }
+        }
+      }
+    },
+    "更多操作": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More"
+          }
+        }
+      }
+    },
+    "更换便签纸颜色（当前：%@）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change note color (currently %@)"
+          }
+        }
+      }
+    },
+    "更新服务启动失败，请重新打开应用。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t start the updater. Reopen the app to try again."
+          }
+        }
+      }
+    },
+    "有新版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update available"
+          }
+        }
+      }
+    },
+    "有未确认草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsynced draft"
+          }
+        }
+      }
+    },
+    "未同步草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsynced Draft"
+          }
+        }
+      }
+    },
+    "未找到可用文件夹。请在「备忘录」中完成账户设置或创建文件夹，然后重新连接。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No folders available. Finish setting up your account or create a folder in Apple Notes, then reconnect."
+          }
+        }
+      }
+    },
+    "未找到系统「备忘录」应用。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Notes couldn’t be found on this Mac."
+          }
+        }
+      }
+    },
+    "未知脚本错误": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown script error"
+          }
+        }
+      }
+    },
+    "未确认草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsynced Draft"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "未能保存到本机历史，草稿已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t save to local history. Your draft is still available."
+          }
+        }
+      }
+    },
+    "未能写入本地恢复记录，已取消删除。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deletion canceled because a recovery copy couldn’t be saved."
+          }
+        }
+      }
+    },
+    "未能写入本地恢复记录，请检查存储空间并拷贝未保存的内容。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t save a recovery copy. Copy any unsaved text and check available storage."
+          }
+        }
+      }
+    },
+    "未能复制配置，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t copy the configuration. Try again."
+          }
+        }
+      }
+    },
+    "未能打开原便签，草稿仍保留在本机。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t open the original note. Your draft is still on this Mac."
+          }
+        }
+      }
+    },
+    "未获得控制「备忘录」的自动化权限，请在系统设置中授权。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow StickyNote to control Apple Notes in System Settings under Privacy & Security → Automation."
+          }
+        }
+      }
+    },
+    "未设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Set"
+          }
+        }
+      }
+    },
+    "未连接工作区": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No workspace connected"
+          }
+        }
+      }
+    },
+    "未配置有效的 STICKYNOTE_MCP_TOKEN，请重新复制 MCP 配置。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STICKYNOTE_MCP_TOKEN is missing or invalid. Copy the MCP configuration again."
+          }
+        }
+      }
+    },
+    "本地旧稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local Draft"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "本地草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local Draft"
+          }
+        }
+      }
+    },
+    "本机历史": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local history"
+          }
+        }
+      }
+    },
+    "柔粉": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft Pink"
+          }
+        }
+      }
+    },
+    "查找": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find"
+          }
+        }
+      }
+    },
+    "查找内容%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find in note%@"
+          }
+        }
+      }
+    },
+    "查找内容…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find…"
+          }
+        }
+      }
+    },
+    "查看上次退出前未确认的草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review unsynced drafts from your last session"
+          }
+        }
+      }
+    },
+    "查看 GitHub 发布页": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View GitHub Releases"
+          }
+        }
+      }
+    },
+    "查看更新…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View Update…"
+          }
+        }
+      }
+    },
+    "查看草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Drafts"
+          }
+        }
+      }
+    },
+    "查看这张便签的历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View this note’s version history"
+          }
+        }
+      }
+    },
+    "标题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title"
+          }
+        }
+      }
+    },
+    "核对": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review"
+          }
+        }
+      }
+    },
+    "核对期间，**备忘录再次发生变化**。请重新读取后再选择版本。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**The note changed again** during verification. Reload before choosing a version."
+          }
+        }
+      }
+    },
+    "检查更新…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for Updates…"
+          }
+        }
+      }
+    },
+    "检查超时，请确认 Mac 已解锁后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The permission check timed out. Unlock your Mac and try again."
+          }
+        }
+      }
+    },
+    "横杠": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashes"
+          }
+        }
+      }
+    },
+    "正在从备忘录加载…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading from Apple Notes…"
+          }
+        }
+      }
+    },
+    "正在准备全文，若未粘贴，请稍后再拖。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading full text. If it doesn’t paste, drag again."
+          }
+        }
+      }
+    },
+    "正在同步…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syncing…"
+          }
+        }
+      }
+    },
+    "正在读取历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading version history"
+          }
+        }
+      }
+    },
+    "正在读取备忘录…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading from Apple Notes…"
+          }
+        }
+      }
+    },
+    "正在连接…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting…"
+          }
+        }
+      }
+    },
+    "正在连接备忘录并载入工作区…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting to Apple Notes and loading your workspace…"
+          }
+        }
+      }
+    },
+    "正文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body"
+          }
+        }
+      }
+    },
+    "正文字号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text size"
+          }
+        }
+      }
+    },
+    "正文已另存，引用样式仅在本机显示。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved as a new note. Quote formatting appears only on this Mac."
+          }
+        }
+      }
+    },
+    "此版本已清理，请刷新历史记录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This version is no longer available. Refresh version history."
+          }
+        }
+      }
+    },
+    "此组合已保留给系统或常用编辑操作。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This shortcut is reserved for macOS or a common editing command."
+          }
+        }
+      }
+    },
+    "此组合已用于「%@」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This shortcut is already assigned to “%@”."
+          }
+        }
+      }
+    },
+    "每天检查一次，安装前会询问你。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check daily and ask before installing."
+          }
+        }
+      }
+    },
+    "每张便签最多 50 版，最长 90 天。常规版本压缩后共 64 MiB。另保留最近一份超大版本和未确认草稿。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to 50 versions per note for 90 days, with a total limit of 64 MiB after compression. The latest oversized version and unsynced drafts are kept separately."
+          }
+        }
+      }
+    },
+    "没有匹配的版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Matching Versions"
+          }
+        }
+      }
+    },
+    "添加或移除分项": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add or Remove List"
+          }
+        }
+      }
+    },
+    "清空「%@」快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear the shortcut for “%@”"
+          }
+        }
+      }
+    },
+    "清空历史": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear History"
+          }
+        }
+      }
+    },
+    "清空历史…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear History…"
+          }
+        }
+      }
+    },
+    "清空快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Shortcut"
+          }
+        }
+      }
+    },
+    "清空所有工作区的历史版本，保留未确认草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear history for all workspaces and keep unsynced drafts"
+          }
+        }
+      }
+    },
+    "清空搜索": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Search"
+          }
+        }
+      }
+    },
+    "清空本机所有工作区的历史版本？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear history for all workspaces on this Mac?"
+          }
+        }
+      }
+    },
+    "漫步": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walk"
+          }
+        }
+      }
+    },
+    "点「授权并连接备忘录」后，在系统弹窗中点「好」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click Allow and Connect, then approve the macOS prompt."
+          }
+        }
+      }
+    },
+    "点击开始记录…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click to start writing…"
+          }
+        }
+      }
+    },
+    "点击收起，向屏幕内侧拖动可撕出独立便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click to collapse. Drag away from the screen edge to open a floating window."
+          }
+        }
+      }
+    },
+    "点按后输入组合键，按 Delete 清空，按 Esc 取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click and press a key combination. Press Delete to clear or Esc to cancel."
+          }
+        }
+      }
+    },
+    "独立悬浮打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open as Floating Note"
+          }
+        }
+      }
+    },
+    "用备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Apple Notes"
+          }
+        }
+      }
+    },
+    "用本地草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Local Draft"
+          }
+        }
+      }
+    },
+    "登录时自动启动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open at login"
+          }
+        }
+      }
+    },
+    "直接跳转至 Apple 备忘录中查看或编辑此笔记%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View or edit this note in Apple Notes%@"
+          }
+        }
+      }
+    },
+    "确认丢弃": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discard"
+          }
+        }
+      }
+    },
+    "确认另存为新便签？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save as a new note?"
+          }
+        }
+      }
+    },
+    "确认替换": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace"
+          }
+        }
+      }
+    },
+    "确认载入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Load"
+          }
+        }
+      }
+    },
+    "移动贴边便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Note Tabs"
+          }
+        }
+      }
+    },
+    "移除": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "移除失败，请稍后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t remove this version. Try again later."
+          }
+        }
+      }
+    },
+    "移除此历史版本？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove this version?"
+          }
+        }
+      }
+    },
+    "移除此版本…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Version…"
+          }
+        }
+      }
+    },
+    "第 %lld 段 · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paragraph %1$lld · %2$@"
+          }
+        }
+      }
+    },
+    "粗体": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bold"
+          }
+        }
+      }
+    },
+    "粘贴": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste"
+          }
+        }
+      }
+    },
+    "系统返回状态码 %d": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS returned error %d."
+          }
+        }
+      }
+    },
+    "纸色预览": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paper color"
+          }
+        }
+      }
+    },
+    "继续另存": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Anyway"
+          }
+        }
+      }
+    },
+    "编辑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "编辑便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editing Notes"
+          }
+        }
+      }
+    },
+    "缺少原始版本，请核对后再保存。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The original version is missing. Review the note before saving."
+          }
+        }
+      }
+    },
+    "置顶便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pin Note"
+          }
+        }
+      }
+    },
+    "置顶或取消置顶": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pin or Unpin Note"
+          }
+        }
+      }
+    },
+    "脚本任务意外终止。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The script stopped unexpectedly."
+          }
+        }
+      }
+    },
+    "脱离边缘卡组为独立悬浮窗": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detach this note into a floating window"
+          }
+        }
+      }
+    },
+    "自动化权限": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automation access"
+          }
+        }
+      }
+    },
+    "自动检查更新": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatically check for updates"
+          }
+        }
+      }
+    },
+    "自动隐藏": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-Hide"
+          }
+        }
+      }
+    },
+    "草稿和历史版本保存在本机，可在偏好设置中管理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage local drafts and history in Settings."
+          }
+        }
+      }
+    },
+    "草稿将**从卡组移除**，仍可在本机历史中查看。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The draft will be **removed from the deck**. You can still find it in local history."
+          }
+        }
+      }
+    },
+    "草稿尚未关联备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draft Not Linked to Notes"
+          }
+        }
+      }
+    },
+    "草稿已更新，请重新确认。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The draft has changed. Review it again."
+          }
+        }
+      }
+    },
+    "草稿有新的修改，请核对后再另存。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The draft changed. Review it before saving a copy."
+          }
+        }
+      }
+    },
+    "薄荷绿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mint"
+          }
+        }
+      }
+    },
+    "薰衣草": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavender"
+          }
+        }
+      }
+    },
+    "设为只读": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make Read-Only"
+          }
+        }
+      }
+    },
+    "访问令牌": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Access token"
+          }
+        }
+      }
+    },
+    "访问权限": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Access"
+          }
+        }
+      }
+    },
+    "试试其他关键词，或清空搜索。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try another search or clear the search field."
+          }
+        }
+      }
+    },
+    "该便签包含附件或暂不支持的格式，请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note contains attachments or unsupported formatting. Edit it in Apple Notes."
+          }
+        }
+      }
+    },
+    "该笔记已加锁，无法通过外部接口修改。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note is locked. Unlock it in Apple Notes to edit it."
+          }
+        }
+      }
+    },
+    "该笔记已在「备忘录」或其他设备中被修改，已暂停保存以防止内容被覆盖。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note changed in Apple Notes or on another device. Saving paused to protect your changes."
+          }
+        }
+      }
+    },
+    "语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        }
+      }
+    },
+    "请使用字母、数字、标点、空格、回车或 Tab 键。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use a letter, number, punctuation mark, Space, Return, or Tab."
+          }
+        }
+      }
+    },
+    "请先保存便签并处理同步冲突，再重新检查更新。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save your notes and resolve sync conflicts, then check again."
+          }
+        }
+      }
+    },
+    "请先核对便签内容，再确认删除。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review the note before confirming deletion."
+          }
+        }
+      }
+    },
+    "请在 Apple 备忘录中解锁。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock in Apple Notes."
+          }
+        }
+      }
+    },
+    "请在系统的登录项中允许 StickyNote 自动启动。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow StickyNote to open at login in System Settings under Login Items."
+          }
+        }
+      }
+    },
+    "请将 StickyNote 移到「应用程序」文件夹后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move StickyNote to the Applications folder and try again."
+          }
+        }
+      }
+    },
+    "请打开 StickyNote，启用 MCP 并检查连接配置是否已过期。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open StickyNote, turn on MCP, and check that the connection settings are up to date."
+          }
+        }
+      }
+    },
+    "请搭配 ⌘、⌥ 或 ⌃ 使用。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include ⌘, ⌥, or ⌃ in the shortcut."
+          }
+        }
+      }
+    },
+    "请核对保存结果": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Saved Note"
+          }
+        }
+      }
+    },
+    "读取文件夹列表，方便你随时切换工作区": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reads your folder list so you can switch workspaces."
+          }
+        }
+      }
+    },
+    "读取本机历史失败，原有文件已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t load local history. Your files are intact."
+          }
+        }
+      }
+    },
+    "贴边便签大小": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note tab size"
+          }
+        }
+      }
+    },
+    "跟随系统": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System Default"
+          }
+        }
+      }
+    },
+    "辅助测试": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing Support"
+          }
+        }
+      }
+    },
+    "运行中": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Running"
+          }
+        }
+      }
+    },
+    "返回便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Notes"
+          }
+        }
+      }
+    },
+    "返回历史版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Version History"
+          }
+        }
+      }
+    },
+    "这可能是草稿的唯一副本，**移除后无法恢复**。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This may be your only copy of the draft. **Removing it can’t be undone**."
+          }
+        }
+      }
+    },
+    "这张便签**已加锁**。请先在 Apple 备忘录中解锁。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note is **locked**. Unlock it in Apple Notes first."
+          }
+        }
+      }
+    },
+    "这张便签也会**从 Apple 备忘录中删除**。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note will also be **deleted from Apple Notes**."
+          }
+        }
+      }
+    },
+    "这张便签在**本机只读**。Apple 备忘录中的更新仍会同步到这里。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note is **read-only on this Mac**. Changes made in Apple Notes still sync here."
+          }
+        }
+      }
+    },
+    "这张便签尚未同步，**删除后无法恢复**。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This note hasn’t synced. **Deleting it can’t be undone**."
+          }
+        }
+      }
+    },
+    "这张便签暂无历史": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Versions Yet"
+          }
+        }
+      }
+    },
+    "这里不支持**文字颜色**。请在 Apple 备忘录中编辑以保留原色。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Text colors** aren’t supported here. Edit in Apple Notes to keep the original colors."
+          }
+        }
+      }
+    },
+    "这里不支持**文字高亮或背景色**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "**Highlights and background colors** aren’t supported here. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "这里不支持部分**字体、字号或排版**。请在 Apple 备忘录中编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some **fonts, sizes or formatting** aren’t supported here. Edit in Apple Notes."
+          }
+        }
+      }
+    },
+    "这里会保留写入前的原文和未同步的草稿。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous versions and unsynced drafts will appear here."
+          }
+        }
+      }
+    },
+    "连接 Apple 备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect to Apple Notes"
+          }
+        }
+      }
+    },
+    "连接备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect to Apple Notes"
+          }
+        }
+      }
+    },
+    "连接备忘录以新建便签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect to Apple Notes to create a note"
+          }
+        }
+      }
+    },
+    "连接工作区后可另存为新便签。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect a workspace to save as a new note."
+          }
+        }
+      }
+    },
+    "退出": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit"
+          }
+        }
+      }
+    },
+    "退出列表后可切换段落样式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit the list to change styles."
+          }
+        }
+      }
+    },
+    "退出可能丢失未保存的内容": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitting could lose unsaved changes"
+          }
+        }
+      }
+    },
+    "退出可能丢失部分草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitting could lose some drafts"
+          }
+        }
+      }
+    },
+    "选择字号和段落样式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Text Size and Paragraph Style"
+          }
+        }
+      }
+    },
+    "选择归档位置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a folder for archived notes"
+          }
+        }
+      }
+    },
+    "选择当前段落的字号和样式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a size and style for this paragraph"
+          }
+        }
+      }
+    },
+    "选择文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a Folder"
+          }
+        }
+      }
+    },
+    "选择横杠或数字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Dashes or Numbers"
+          }
+        }
+      }
+    },
+    "选择要同步的备忘录文件夹": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an Apple Notes folder to sync"
+          }
+        }
+      }
+    },
+    "通用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General"
+          }
+        }
+      }
+    },
+    "部分便签的同步结果尚未确认": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some notes may not have synced"
+          }
+        }
+      }
+    },
+    "部分内容无法完整显示，保存可能**丢失文字或格式**。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some content can’t be displayed. Saving could **remove text or formatting**."
+          }
+        }
+      }
+    },
+    "部分草稿还未保存到本机历史。请先返回便签，复制需要保留的内容。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some drafts haven’t been saved to local history yet. Go back and copy any text you want to keep."
+          }
+        }
+      }
+    },
+    "配置含访问令牌，请仅用于可信客户端。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The configuration includes an access token. Use it only with clients you trust."
+          }
+        }
+      }
+    },
+    "重做": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redo"
+          }
+        }
+      }
+    },
+    "重新读取": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload"
+          }
+        }
+      }
+    },
+    "重新读取备忘录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload from Apple Notes"
+          }
+        }
+      }
+    },
+    "重新连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnect"
+          }
+        }
+      }
+    },
+    "重置令牌": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Token"
+          }
+        }
+      }
+    },
+    "重置令牌…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Token…"
+          }
+        }
+      }
+    },
+    "重置访问令牌？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset the access token?"
+          }
+        }
+      }
+    },
+    "重试": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry"
+          }
+        }
+      }
+    },
+    "重试连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "钉上图钉（置顶便签）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pin Note"
+          }
+        }
+      }
+    },
+    "钉住便签，防止自动收起": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pin to keep this note open"
+          }
+        }
+      }
+    },
+    "锁定正文不显示，含附件或表格的便签仅供查看": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locked text stays hidden. Notes with attachments or tables are read-only."
+          }
+        }
+      }
+    },
+    "零宽不换行空格": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zero-width nonbreaking space"
+          }
+        }
+      }
+    },
+    "页内查找": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find in Note"
+          }
+        }
+      }
+    },
+    "预览%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview %@"
+          }
+        }
+      }
+    },
+    "预览%@，不更改便签颜色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview %@ without changing your notes"
+          }
+        }
+      }
+    },
+    "预览此版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview this version"
+          }
+        }
+      }
+    },
+    "默认只读。开启后可新建、打开和编辑便签，不能删除或归档。整篇改写会清除原有格式。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Access is read-only by default. Turn this on to let agents create, open, and edit notes. Agents can’t delete or archive notes. Replacing the entire text removes formatting."
+          }
+        }
+      }
+    },
+    "默认显示的便签上限": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximum notes shown by default"
+          }
+        }
+      }
+    },
+    "默认最多显示": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximum visible notes"
+          }
+        }
+      }
+    },
+    "鼠标移开时": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When the pointer leaves"
+          }
+        }
+      }
+    },
+    "（%@）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (%@)"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
